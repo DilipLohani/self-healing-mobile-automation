@@ -73,6 +73,7 @@ jobs:
           profile: pixel_6
           disable-animations: true
           script: |
+            bash scripts/ci-prepare-emulator.sh
             APP_BUILD=v1 npm run test:e2e
             APP_BUILD=v2-drift npm run test:e2e
       - name: Heal summary
