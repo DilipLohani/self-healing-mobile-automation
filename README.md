@@ -1,6 +1,6 @@
 # Self-healing mobile automation that knows drift from bugs
 
-[![CI](https://github.com/DilipLohani/Appium_MobileAutomation/actions/workflows/ci.yml/badge.svg)](https://github.com/DilipLohani/Appium_MobileAutomation/actions/workflows/ci.yml)
+[![CI](https://github.com/DilipLohani/self-healing-mobile-automation/actions/workflows/ci.yml/badge.svg)](https://github.com/DilipLohani/self-healing-mobile-automation/actions/workflows/ci.yml)
 ![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178C6?logo=typescript&logoColor=white)
 ![WebdriverIO](https://img.shields.io/badge/WebdriverIO-9-EA5906?logo=webdriverio&logoColor=white)
 ![Appium](https://img.shields.io/badge/Appium-3%20·%20UiAutomator2-662CB6?logo=appium&logoColor=white)
