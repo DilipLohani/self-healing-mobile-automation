@@ -145,7 +145,7 @@ UiAutomator2 driver, and `apktool` (`brew install apktool`).
 
 ```bash
 npm ci
-npm run test:unit                      # 139 unit tests, no device
+npm run test:unit                      # 144 unit tests, no device
 npm run bench -- --gate                # healing benchmark, no device
 
 npm run builds                         # make builds/general-store-{v2-drift,v3-bug}.apk
